@@ -11,12 +11,11 @@ short and honest.
 
 When you use Louisianna, we store:
 
-- **Account identity.** Louisianna uses **Sign In with Apple** as the
-  only authentication method. Apple shares your Apple ID with us as an
-  anonymous identifier, plus the name and email address you choose to
-  share at sign-in time. You can pick "Hide My Email" and Apple will
-  give us a private relay address instead. We never see your Apple
-  password.
+- **Account identity.** Louisianna authenticates you with an **email
+  address and password**, handled by our auth provider Supabase.
+  Supabase stores a salted hash of your password — we never see your
+  plaintext password. Your email is used only for sign-in and (in the
+  future) password recovery; it is not shown to other users.
 - **Profile information you provide.** Your username (required, must
   be unique), display name (optional), bio (optional), and avatar photo
   (optional).
@@ -57,8 +56,9 @@ Louisianna user:
 
 What is **NOT** visible to other users:
 
-- Your **email address** (whether real or Apple's private relay).
-- Your **Apple ID identifier**.
+- Your **email address**.
+- Your **password** (we never see it in plaintext; only a salted hash
+  is stored).
 
 ## 3. Where the data lives
 
