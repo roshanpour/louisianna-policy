@@ -111,6 +111,6 @@ reflected in the app and on this page.
 
 Questions about this policy, or about your data:
 
-**rpourghasemi@cvector.energy**
+**roshan.pourghasemi13@gmail.com**
 
 — Louisianna
